@@ -30,6 +30,13 @@ Create a PUT route for `/fruits/:fruitId`:
 
 ### 2. Update the document
 
+<details>
+<summary><strong>Example Image</strong></summary>
+<img src="assets/edit-redirect.gif">
+</details>
+
+<br>
+
 `Fruit.findByIdAndUpdate()` accepts two arguments: the fruit’s ID first, then the new data.
 
 Update your PUT route:
@@ -54,9 +61,8 @@ Update your PUT route:
 <p><strong>The temporary route for testing:</strong></p>
 
 <pre><code class="language-javascript">app.put('/fruits/:fruitId', (req, res) =&gt; {
-  console.log(req.params.fruitId)
   console.log(req.body)
-  res.send(req.body)
+  res.send(`Edited fruit: ${req.params.fruitId}`)
 })</code></pre>
 
 <p><strong>After testing, replace it with the completed route:</strong></p>
