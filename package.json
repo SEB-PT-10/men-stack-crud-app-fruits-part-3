@@ -1,0 +1,13 @@
+{
+  "name": "men-stack-crud-app-fruits-part-3",
+  "version": "1.0.0",
+  "description": "Continue the MongoDB Fruits app from Part 2. Use form submissions to delete a fruit, load an edit form, and save changes. Finish by testing all four CRUD operations and reviewing the complete route chart.",
+  "scripts": {
+    "mdv": "node md-validate.js"
+  },
+  "type": "module",
+  "author": "General Assembly",
+  "devDependencies": {
+    "ga-mdlint": "^1.0.5"
+  }
+}

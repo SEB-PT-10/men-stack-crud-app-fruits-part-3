@@ -1,0 +1,195 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "Fruits Part 3: Edit and Delete Fruits",
+    "name": "men-stack-crud-app-fruits-part-3",
+    "type": "Lesson",
+    "about": "Continue the MongoDB Fruits app from Part 2. Use form submissions to delete a fruit, load an edit form, and save changes. Finish by testing all four CRUD operations and reviewing the complete route chart.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Verify the Part 2 app and database connection",
+          "learningObjective": "Verify the Part 2 app and database connection",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Distinguish Edit, Update and Delete",
+          "learningObjective": "Distinguish Edit, Update and Delete",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Delete a Fruit",
+          "dirName": "delete-a-fruit",
+          "type": "Content",
+          "skill": "Use method override to send a DELETE request and remove a document",
+          "learningObjective": "Use method override to send a DELETE request and remove a document",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Build the Edit Fruit Page",
+          "dirName": "build-the-edit-fruit-page",
+          "type": "Content",
+          "skill": "Render a form with the existing values from a single document",
+          "learningObjective": "Render a form with the existing values from a single document",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Update a Fruit",
+          "dirName": "update-a-fruit",
+          "type": "Content",
+          "skill": "Use a PUT route to save changes to an existing document",
+          "learningObjective": "Use a PUT route to save changes to an existing document",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Recap and Practice",
+          "dirName": "recap",
+          "type": "Content",
+          "skill": "Connect the routes, forms, models and database operations",
+          "learningObjective": "Connect the routes, forms, models and database operations",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 20
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Verify the Part 2 app and database connection",
+          "learningObjective": "Verify the Part 2 app and database connection",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Distinguish Edit, Update and Delete",
+          "learningObjective": "Distinguish Edit, Update and Delete",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Delete a Fruit",
+          "dirName": "delete-a-fruit",
+          "type": "Content",
+          "skill": "Use method override to send a DELETE request and remove a document",
+          "learningObjective": "Use method override to send a DELETE request and remove a document",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Build the Edit Fruit Page",
+          "dirName": "build-the-edit-fruit-page",
+          "type": "Content",
+          "skill": "Render a form with the existing values from a single document",
+          "learningObjective": "Render a form with the existing values from a single document",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Update a Fruit",
+          "dirName": "update-a-fruit",
+          "type": "Content",
+          "skill": "Use a PUT route to save changes to an existing document",
+          "learningObjective": "Use a PUT route to save changes to an existing document",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Recap and Practice",
+          "dirName": "recap",
+          "type": "Content",
+          "skill": "Connect the routes, forms, models and database operations",
+          "learningObjective": "Connect the routes, forms, models and database operations",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 20
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}
