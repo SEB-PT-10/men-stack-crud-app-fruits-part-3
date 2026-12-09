@@ -24,16 +24,17 @@ In `views/fruits/show.ejs`, before the Delete form:
 
 Create `views/fruits/edit.ejs` and copy `new.ejs` into it.
 
-- Change the title and heading to **Edit Fruit**.
+- Change the title, heading, and submit button to **Edit Fruit**.
 - Keep the existing labels, input IDs, and stylesheet link. **No new CSS is needed.**
 
 ### 3. Create the Edit route
+
+![edit-form](./assets/edit-form.png)
 
 Add a GET route for `/fruits/:fruitId/edit`:
 
 - Render `fruits/edit.ejs`
 
-> ❓ Why do you think we chose `/fruits/:fruitId/edit` rather than `/fruits/:fruitId` to render our form?
 
 ### 4. Find the Fruit in the database and pass it to the edit form
 
@@ -43,12 +44,15 @@ Add a GET route for `/fruits/:fruitId/edit`:
 
 ### 5. Modify our Edit form to pre-populate with the fruit details
 
+![edit-form-pre-populated](./assets/edit-form-pre-populated.png)
+
 - Keep `method="POST"`.
-- Set the form’s action to `/fruits/<%= fruit._id %>?_method=PUT`.
+- Set the form’s action to a new route that doesn't exist yet `/fruits/<%= fruit._id %>?_method=PUT` (we will build this route in the next section).
+- Add a `value` attribute to each input.
 - **Use each text input’s `value` attribute to display the fruit’s current name and image URL.**
 - Use an EJS conditional to add `checked` to the checkbox when `fruit.isReadyToEat` is true (we haven't done this in class yet, so try your best or check the solution).
-> 💡 A checkbox is checked whenever the `checked` attribute is present—even with `checked="false"`. Use a conditional to include or leave out the attribute.
-- Change the button text to **Save Changes**.
+  
+> 💡 A checkbox is checked whenever the `checked` attribute is present. Use a conditional to include or leave out the attribute.
 
 ### Test your work
 
@@ -57,7 +61,7 @@ Add a GET route for `/fruits/:fruitId/edit`:
 - Confirm that the form contains that fruit’s name and image URL.
 - Test fruits with different readiness values. Confirm that the checkbox matches each fruit.
 
-We will handle the **Save Changes** submission in the next step.
+We will handle the submission in the next step.
 
 <details>
 <summary><strong>💡 View solution</strong></summary>
