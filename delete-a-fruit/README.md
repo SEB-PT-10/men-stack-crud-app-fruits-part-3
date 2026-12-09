@@ -97,6 +97,8 @@ The browser should display that fruit’s ID. The fruit should still exist becau
 
 ### 3. Delete the document
 
+![delete-fruit](./assets/deleting-a-fruit.gif)
+
 ❗️ Use the `Fruit.findByIdAndDelete()` method from our Fruit model to remove the fruit from the database.  Pass the method the id of the fruit you want to delete as an argument.
 
 - Wait for the operation to finish, using our `async` and `await` pattern.
