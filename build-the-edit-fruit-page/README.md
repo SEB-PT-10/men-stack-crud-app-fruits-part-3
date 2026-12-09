@@ -13,35 +13,42 @@ Let users open a form containing a fruit’s current information.
 
 ### 1. Add the Edit link
 
+![edit-link](./assets/edit-link.png)
+
 In `views/fruits/show.ejs`, before the Delete form:
 
 - Add an **Edit Fruit** link.
-- Link to `/fruits/FRUIT_ID/edit`, using the current fruit’s `_id`.
+- Link to `/fruits/FRUIT_ID_GOES_HERE/edit`, using the current fruit’s `_id`. (Look at the action in the Delete form for help with the current fruits `FRUIT_ID_GOES_HERE`)
 
-### 2. Create the Edit route
-
-Add a GET route for `/fruits/:fruitId/edit`:
-
-- Use `Fruit.findById()` to find the fruit identified in the URL.
-- Use `async` and `await`. Store the result in `foundFruit`.
-- Render `fruits/edit.ejs`, passing `foundFruit` through the locals object as `fruit`.
-
-### 3. Build the Edit form
+### 2. Build the Edit form
 
 Create `views/fruits/edit.ejs` and copy `new.ejs` into it.
 
-Update the page:
-
 - Change the title and heading to **Edit Fruit**.
+- Keep the existing labels, input IDs, and stylesheet link. **No new CSS is needed.**
+
+### 3. Create the Edit route
+
+Add a GET route for `/fruits/:fruitId/edit`:
+
+- Render `fruits/edit.ejs`
+
+> ❓ Why do you think we chose `/fruits/:fruitId/edit` rather than `/fruits/:fruitId` to render our form?
+
+### 4. Find the Fruit in the database and pass it to the edit form
+
+- Use `Fruit.findById()` to find the fruit identified in the URL.
+- Use `async` and `await`. Store the result in the variable `foundFruit`.
+- Use the locals object to pass `foundFruit` as `fruit`.
+
+### 5. Modify our Edit form to pre-populate with the fruit details
+
 - Keep `method="POST"`.
 - Set the form’s action to `/fruits/<%= fruit._id %>?_method=PUT`.
-- Use each text input’s `value` attribute to display the fruit’s current name and image URL.
-- Use an EJS conditional to add `checked` to the checkbox when `fruit.isReadyToEat` is true.
+- **Use each text input’s `value` attribute to display the fruit’s current name and image URL.**
+- Use an EJS conditional to add `checked` to the checkbox when `fruit.isReadyToEat` is true (we haven't done this in class yet, so try your best or check the solution).
+> 💡 A checkbox is checked whenever the `checked` attribute is present—even with `checked="false"`. Use a conditional to include or leave out the attribute.
 - Change the button text to **Save Changes**.
-
-> 💡 A checkbox is checked whenever the `checked` attribute is present—even with `checked="false"`. Use your conditional to include or leave out the attribute.
-
-Keep the existing labels, input IDs, and stylesheet link. **No new CSS is needed.**
 
 ### Test your work
 
