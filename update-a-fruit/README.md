@@ -4,17 +4,21 @@
 </h1>
 
 **Learning objective:** By the end of this lesson, students will be able to use a PUT route to save changes to an existing document.
+
 ## 🎓 You Do: Save Changes to a Fruit
 
 Our Edit form sends updated information. Complete the Update route to save it.
 
 ### 1. Check the submitted data
 
+![res.send](./assets/res-send.png)
+
+![terminal](./assets/terminal.png)
+
 Create a PUT route for `/fruits/:fruitId`:
 
-- Log the fruit’s ID from the URL.
+- Send a message to the client/browser with the fruit’s ID from the URL.
 - Log the submitted form data.
-- Send the form data back to the browser.
 
 **Test your work:**
 
@@ -31,7 +35,7 @@ Create a PUT route for `/fruits/:fruitId`:
 Update your PUT route:
 
 - Repeat the checkbox conversion from the Create route.
-- Use `Fruit.findByIdAndUpdate()` with the ID and submitted data.
+- Use `Fruit.findByIdAndUpdate()` with the ID as the first argument and the submitted form data as the second argument.
 - Use `async` and `await` to wait for the database operation.
 - Replace `res.send()` with a redirect to that fruit’s **Show page**.
 
@@ -73,5 +77,7 @@ Update your PUT route:
 <hr>
 
 </details>
+
+<br>
 
 🎉 You have now built all four CRUD operations using seven RESTful resource routes!
