@@ -91,7 +91,7 @@ The fruit should still exist in the database.
 
 <details>
 <summary><strong>Example Image</strong></summary>
-<img src="men-stack-crud-app-fruits-part-3/delete-a-fruit/assets/deleting-a-fruit.gif">
+<img src="assets/deleting-a-fruit.gif">
 </details>
 
 <br>
