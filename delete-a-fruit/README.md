@@ -57,54 +57,58 @@ When we submit the form:
 
 ## 🎓 You Do: Delete a Fruit
 
-![delete-button](./assets/delete-button.png)
-
 Add a working **Delete Fruit** button to the Show page.
 
 ### 1. Build the form
 
-At the bottom of `views/fruits/show.ejs`, before the closing `</body>` tag:
+![delete-button](./assets/delete-button.png)
 
-- Add a form with a submit button with the text **Delete Fruit**.
-- Build the action URL using the current fruit’s `_id` and the method override: `/fruits/<%= fruit._id %>?_method=DELETE`
-- Give the button the class `delete-button`.
+In `views/fruits/show.ejs`, add a form with:
 
-We do not need inputs for this form. The fruit’s ID is already in the URL.
+- **Action:** `/fruits/<%= fruit._id %>?_method=DELETE`
+- **Method:** `POST`
+- **Submit button:** Delete Fruit
+- **Button class:** `delete-button`
 
-In `public/style.css`, give `.delete-button` a background color of `#a33131`. Our existing button styles will handle the other styling.
+> 💡 No inputs are needed. The fruit's ID is already in the URL!
 
-### 2. Check that the request reaches our route
+In `public/style.css`, give `.delete-button` a background color of `#a33131`.
+
+### 2. Create and test the route
 
 ![delete-message](./assets/delete-route-message.png)
 
-❗️ New HTTP method in our server.js - **app.delete**
+In `server.js`:
 
-In `server.js`, create a dynamic **DELETE route** using `app.delete()`.
+- Create a DELETE route using `app.delete()`.
+- Use the same URL pattern as the Show route.
+- Use `res.send()` and the ID from the URL to display:
 
-Use the same URL pattern as our Show route.
+  `Delete fruit: THE_FRUIT_ID`
 
-For now, make the route **send a response** containing:
+🧪 **Test your work:**
 
-```text
-Delete fruit: THE_FRUIT_ID
-```
+Click **Delete Fruit**. You should see the fruit's ID in the browser.
 
-Get the ID from the request’s URL.
+The fruit should still exist in the database.
 
-**Check your work:** With the app running using `nodemon server.js`, open a fruit’s Show page and click **Delete Fruit**.
-
-The browser should display that fruit’s ID. The fruit should still exist because we have only tested the route.
-
-### 3. Delete the document
+### 3. Delete the fruit
 
 ![delete-fruit](./assets/deleting-a-fruit.gif)
 
-❗️ Use the `Fruit.findByIdAndDelete()` method from our Fruit model to remove the fruit from the database.  Pass the method the id of the fruit you want to delete as an argument.
+Update your DELETE route:
 
-- Wait for the operation to finish, using our `async` and `await` pattern.
-- Replace the temporary response with a redirect to `/fruits`.
+- Use `Fruit.findByIdAndDelete()` to delete the fruit by its ID.
+- Use `async` and `await` to wait for the database operation.
+- Replace `res.send()` with a redirect to `/fruits`.
 
-**Check your work:** Delete a fruit from its Show page. You should return to the Index page, where that fruit no longer appears. The other fruits should remain.
+🧪 **Test your work:**
+
+- Open a fruit's Show page.
+- Click **Delete Fruit**.
+- Confirm that you return to the Index page.
+- Confirm that only the selected fruit has been deleted.
+
 
 <details>
 <summary><strong>💡 View solution</strong></summary>
