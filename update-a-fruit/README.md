@@ -4,38 +4,74 @@
 </h1>
 
 **Learning objective:** By the end of this lesson, students will be able to use a PUT route to save changes to an existing document.
+## 🎓 You Do: Save Changes to a Fruit
 
-## Our edit form can send data, but nothing saves it yet
+Our Edit form sends updated information. Complete the Update route to save it.
 
-Add a temporary Update route to check the request before touching the database:
+### 1. Check the submitted data
 
-```js
-app.put('/fruits/:fruitId', (req, res) => {
-  console.log(req.params.fruitId);
-  console.log(req.body);
-  res.send(req.body);
-});
-```
+Create a PUT route for `/fruits/:fruitId`:
 
-Submit the Edit form. The URL parameter identifies which fruit to update, and the body contains the new values. We need both.
+- Log the fruit’s ID from the URL.
+- Log the submitted form data.
+- Send the form data back to the browser.
 
-Replace the route:
+**Test your work:**
 
-```js
-app.put('/fruits/:fruitId', async (req, res) => {
+- Open a fruit’s Edit page.
+- Change its name and click **Save Changes**.
+- Check the ID and submitted data in the terminal.
+
+> 💡 The URL identifies **which fruit** to update. The form data contains **the new values**. We need both.
+
+### 2. Update the document
+
+`Fruit.findByIdAndUpdate()` accepts two arguments: the fruit’s ID first, then the new data.
+
+Update your PUT route:
+
+- Repeat the checkbox conversion from the Create route.
+- Use `Fruit.findByIdAndUpdate()` with the ID and submitted data.
+- Use `async` and `await` to wait for the database operation.
+- Replace `res.send()` with a redirect to that fruit’s **Show page**.
+
+**Test your work:**
+
+- Edit a fruit’s name and image URL, then save.
+- Confirm that its Show page displays the changes.
+- Test the checkbox once checked and once unchecked.
+- Confirm that the fruit keeps the same ID and no extra fruit is created.
+
+<details>
+<summary><strong>💡 View solution</strong></summary>
+
+<hr>
+
+<p><strong>The temporary route for testing:</strong></p>
+
+<pre><code class="language-javascript">app.put('/fruits/:fruitId', (req, res) =&gt; {
+  console.log(req.params.fruitId)
+  console.log(req.body)
+  res.send(req.body)
+})</code></pre>
+
+<p><strong>After testing, replace it with the completed route:</strong></p>
+
+<pre><code class="language-javascript">app.put('/fruits/:fruitId', async (req, res) =&gt; {
   if (req.body.isReadyToEat === 'on') {
-    req.body.isReadyToEat = true;
+    req.body.isReadyToEat = true
   } else {
-    req.body.isReadyToEat = false;
+    req.body.isReadyToEat = false
   }
 
-  await Fruit.findByIdAndUpdate(req.params.fruitId, req.body);
-  res.redirect(`/fruits/${req.params.fruitId}`);
-});
-```
+  await Fruit.findByIdAndUpdate(req.params.fruitId, req.body)
+  res.redirect(`/fruits/${req.params.fruitId}`)
+})</code></pre>
 
-We repeat the checkbox conversion from Create. `Fruit.findByIdAndUpdate()` receives the ID first and the new data second. Instead of creating a new document, it changes the existing one. We redirect to the fruit's Show page so the user sees the changes.
+<p><code>req.params.fruitId</code> identifies the document. <code>req.body</code> provides its updated values. After saving, we redirect to that fruit’s Show page.</p>
 
-🎓 **You Do:** Change a fruit's name, image and readiness. Check the Show page and Compass. Did the `_id` change? Did the number of documents change? Try unchecking a previously checked fruit.
+<hr>
 
-You have now built all four CRUD operations using seven RESTful resource routes!
+</details>
+
+🎉 You have now built all four CRUD operations using seven RESTful resource routes!
