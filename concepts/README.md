@@ -30,5 +30,3 @@ We used this pattern when creating a fruit. We will repeat it when editing:
 For an edit, `req.params.fruitId` identifies the document. `req.body` contains the new values. We will also add `DELETE /fruits/:fruitId` to remove a document.
 
 Our forms send GET or POST requests. In the next section, we will add middleware that lets Express treat a form's POST request as DELETE or PUT.
-
-🎓 **You Do:** Write the route from the table for each action: open the edit form, then save a changed name. Identify which request needs the fruit ID and new form values.
