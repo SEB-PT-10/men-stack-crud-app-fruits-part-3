@@ -5,7 +5,7 @@
 
 ## Fruit photo bank
 
-Paste a direct image URL into the Image URL field, not the photo page address. The photo pages below identify the images and creators. These are free stock photographs, not AI-generated. [Pexels license](https://www.pexels.com/license/). The source pages were checked; the image CDN could not be independently loaded during preparation. Test these links before class. For an offline alternative, download the photos from their pages into `public/images` and temporarily use `type="text"` for the image inputs to allow a relative `/images/apple.jpg` path, or use full local `http://localhost:3000/images/apple.jpg` URLs with the existing `type="url"` inputs.
+Paste a direct image URL into the Image URL field, not the photo page address. The photo pages below identify the images and creators. These are free stock photographs. [Pexels license](https://www.pexels.com/license/). 
 
 | Image | Source | Direct image URL |
 | --- | --- | --- |
