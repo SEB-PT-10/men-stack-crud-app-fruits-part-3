@@ -48,38 +48,59 @@ The seven resource routes plus Home give us eight routes in total. Create and In
 
 Choose a challenge below. Complete **7 before 8**.
 
-### 1. Add a Description
+### 1. Add a Description and Amount
 
-- Add a `description` field with the type `String` to the Fruit schema.
-- Add a description input to the New and Edit forms.
-- Display the description on the Show page.
+- Add `description` as a `String` and `amount` as a `Number` to the Fruit schema.
+- Add a `<textarea>` for the description to both forms.
+- Add a number input for the amount, allowing whole numbers of zero or more.
+- Fill both fields with their current values in the Edit form.
+- Display both values on the Show page.
+- Include the new controls in our existing form styling.
 
-**Test your work:** Create a fruit with a description, then edit it. Confirm that the Show page displays the changes.
+**Test your work:** Create a fruit with a description and amount, then edit both. Confirm that the Show page displays the changes.
 
 <details>
 <summary><strong>💡 View solution</strong></summary>
 
-<p>Add this property to your existing Fruit schema. Remember the comma between properties:</p>
+<p>Add these properties to your existing Fruit schema. Remember the comma between properties:</p>
 
-<pre><code class="language-javascript">description: String</code></pre>
+<pre><code class="language-javascript">description: String,
+amount: Number</code></pre>
 
-<p>Inside the New form:</p>
-
-<pre><code class="language-html">&lt;label for="description"&gt;Description:&lt;/label&gt;
-&lt;input type="text" id="description" name="description"&gt;</code></pre>
-
-<p>Inside the Edit form:</p>
+<p><strong>Inside the New form:</strong></p>
 
 <pre><code class="language-html">&lt;label for="description"&gt;Description:&lt;/label&gt;
-&lt;input type="text" id="description" name="description" value="&lt;%= fruit.description %&gt;"&gt;</code></pre>
+&lt;textarea id="description" name="description" rows="4"&gt;&lt;/textarea&gt;
 
-<p>On the Show page:</p>
+&lt;label for="amount"&gt;Amount:&lt;/label&gt;
+&lt;input type="number" id="amount" name="amount" min="0" step="1" required&gt;</code></pre>
 
-<pre><code class="language-html">&lt;p&gt;&lt;%= fruit.description %&gt;&lt;/p&gt;</code></pre>
+<p><strong>Inside the Edit form:</strong></p>
 
-<p>Save your JavaScript changes so nodemon restarts. Existing fruits will not have descriptions until you edit and save them.</p>
+<pre><code class="language-html">&lt;label for="description"&gt;Description:&lt;/label&gt;
+&lt;textarea id="description" name="description" rows="4"&gt;&lt;%= fruit.description %&gt;&lt;/textarea&gt;
 
-<p>If you complete challenge 5, remember to include <code>description</code> in your new data object.</p>
+&lt;label for="amount"&gt;Amount:&lt;/label&gt;
+&lt;input type="number" id="amount" name="amount" min="0" step="1" value="&lt;%= fruit.amount %&gt;" required&gt;</code></pre>
+
+<p>A textarea’s starting text goes <strong>between its opening and closing tags</strong>. It does not use a <code>value</code> attribute.</p>
+
+<p><strong>On the Show page:</strong></p>
+
+<pre><code class="language-html">&lt;p&gt;Description: &lt;%= fruit.description %&gt;&lt;/p&gt;
+&lt;p&gt;Amount: &lt;%= fruit.amount %&gt;&lt;/p&gt;</code></pre>
+
+<p><strong>In public/style.css:</strong></p>
+
+<p>Find the rule that styles our text inputs, URL inputs, and buttons. Replace its selector—the part before the opening brace—with:</p>
+
+<pre><code class="language-css">input[type="text"], input[type="url"], input[type="number"], textarea, button</code></pre>
+
+<p>Keep the declarations inside the rule unchanged. This applies the same styling to our new controls.</p>
+
+<p>Save your JavaScript changes so nodemon restarts. Edit and save existing fruits to populate their new fields.</p>
+
+<p>If you complete challenge 5, include both <code>description</code> and <code>amount</code> in your new data object.</p>
 
 </details>
 
