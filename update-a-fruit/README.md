@@ -5,7 +5,7 @@
 
 **Learning objective:** By the end of this lesson, students will be able to use a PUT route to save changes to an existing document.
 
-## Problem: Our edit form can send data, but nothing saves it yet
+## Our edit form can send data, but nothing saves it yet
 
 Add a temporary Update route to check the request before touching the database:
 
