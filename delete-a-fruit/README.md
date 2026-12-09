@@ -69,10 +69,9 @@ In `views/fruits/show.ejs`, add a form with:
 - **Method:** `POST`
 - **Submit button:** Delete Fruit
 - **Button class:** `delete-button`
+- In `public/style.css`, give `.delete-button` a background color of `#a33131`.
 
 > 💡 No inputs are needed. The fruit's ID is already in the URL!
-
-In `public/style.css`, give `.delete-button` a background color of `#a33131`.
 
 ### 2. Create and test the route
 
@@ -81,28 +80,29 @@ In `public/style.css`, give `.delete-button` a background color of `#a33131`.
 In `server.js`:
 
 - Create a DELETE route using `app.delete()`.
-- Use the same URL pattern as the Show route.
-- Use `res.send()` and the ID from the URL to display:
-
-  `Delete fruit: THE_FRUIT_ID`
-
-🧪 **Test your work:**
+- Use a dynamic URL (look back at the SHOW route for help).
+- Display: `Delete fruit: THE_FRUIT_ID`
 
 Click **Delete Fruit**. You should see the fruit's ID in the browser.
 
 The fruit should still exist in the database.
 
-### 3. Delete the fruit
+### 3. Delete the fruit from the database
 
-![delete-fruit](./assets/deleting-a-fruit.gif)
+<details>
+<summary><strong>Example Image</strong></summary>
+<img src="/assets/deleting-a-fruit.gif">
+</details>
+
+<!-- ![delete-fruit](./assets/deleting-a-fruit.gif) -->
 
 Update your DELETE route:
 
-- Use `Fruit.findByIdAndDelete()` to delete the fruit by its ID.
+- Use `Fruit.findByIdAndDelete()` to delete the fruit by its _id (make sure to pass the _id as an argument).
 - Use `async` and `await` to wait for the database operation.
 - Replace `res.send()` with a redirect to `/fruits`.
 
-🧪 **Test your work:**
+**Test your work:**
 
 - Open a fruit's Show page.
 - Click **Delete Fruit**.
